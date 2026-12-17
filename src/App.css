@@ -1,0 +1,15 @@
+body { margin: 0; background: #0f1626; color: #fff; font-family: sans-serif; }
+.app { max-width: 480px; margin: auto; padding: 16px; text-align: center; }
+button, input { font-size: 16px; padding: 12px; margin: 6px; border-radius: 10px; border: 0; }
+button { background: #d7373f; color: #fff; }
+button:disabled { opacity: 0.4; }
+.village { position: relative; height: 65vh; overflow: hidden; border-radius: 16px; background: #dbe7f3; }
+.item { position: absolute; transform: translate(-50%, -50%); font-size: 36px; }
+.item small { font-size: 20px; }
+.santa { transition: left 0.4s, top 0.4s; }
+.fog { position: absolute; inset: 0; pointer-events: none; }
+.snow { position: absolute; top: -20px; pointer-events: none; animation: fall 6s linear infinite; }
+@keyframes fall { to { transform: translateY(75vh); } }
+.card, .bubble { background: #fff; color: #222; border-radius: 12px; padding: 12px; }
+.pop { animation: pop 0.5s; }
+@keyframes pop { from { transform: scale(0.3); } 70% { transform: scale(1.1); } }
